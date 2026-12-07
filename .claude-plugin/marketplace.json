@@ -1,0 +1,11 @@
+{
+  "name": "everyday-llm-council",
+  "owner": { "name": "DennyKot", "url": "https://github.com/DennyKot" },
+  "plugins": [
+    {
+      "name": "everyday-llm-council",
+      "source": "./",
+      "description": "Everyday LLM Council: expert personas debate, peer-rank, and a chairman decides. No API keys."
+    }
+  ]
+}

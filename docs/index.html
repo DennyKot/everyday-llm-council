@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everyday LLM Council – a Claude Code skill for multi-agent debate | No API keys</title>
+<meta name="description" content="Free Claude Code skill inspired by Karpathy's LLM Council: expert AI personas answer, anonymously peer-review and rank each other, and a chairman decides. One SKILL.md, no API keys.">
+<meta name="keywords" content="LLM council, Claude Code skill, Claude skills, multi-agent debate, AI expert panel, subagents, Karpathy llm-council">
+<link rel="canonical" href="https://dennykot.github.io/everyday-llm-council/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Everyday LLM Council for Claude Code">
+<meta property="og:description" content="Ask a council of AI experts. Get one ranked decision. No API keys.">
+<meta property="og:url" content="https://dennykot.github.io/everyday-llm-council/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Everyday LLM Council",
+  "description": "A Claude Code skill: expert AI personas debate, anonymously peer-rank each other, and a chairman synthesizes one decision. Inspired by Andrej Karpathy's llm-council.",
+  "codeRepository": "https://github.com/DennyKot/everyday-llm-council",
+  "programmingLanguage": "Markdown",
+  "license": "https://opensource.org/licenses/MIT",
+  "author": {"@type": "Person", "name": "DennyKot", "url": "https://github.com/DennyKot"},
+  "keywords": "LLM council, Claude Code skill, multi-agent debate, subagents"
+}
+</script>
+<style>
+  :root { --ink:#1d1d1b; --muted:#5f5e5a; --accent:#c2552f; --bg:#faf9f5; --card:#fff; --line:#e6e3da; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 2.4rem; line-height:1.15; margin:0 0 12px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 10px; }
+  .lead { font-size: 1.2rem; color: var(--muted); margin: 0 0 24px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; padding:10px 18px; border-radius:8px; text-decoration:none; font-weight:600; }
+  pre { background:#1d1d1b; color:#f4f2ec; padding:14px 16px; border-radius:8px; overflow-x:auto; font-size:.9rem; }
+  ol li { margin-bottom: 6px; }
+  .note { border-left: 3px solid var(--accent); padding: 4px 14px; color: var(--muted); background: var(--card); }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Everyday LLM Council for Claude Code</h1>
+  <p class="lead">Ask a council of AI experts. Get one ranked decision. No API keys.</p>
+  <p><a class="btn" href="https://github.com/DennyKot/everyday-llm-council">View on GitHub</a></p>
+
+  <p class="note">A simple, everyday version inspired by Andrej Karpathy's
+  <a href="https://github.com/karpathy/llm-council">LLM Council</a>. Community project, not affiliated with Andrej Karpathy or Anthropic.</p>
+
+  <h2>What it does</h2>
+  <p>One <code>/council</code> command runs a multi-agent debate inside Claude Code. Expert personas (architect, skeptic, security reviewer, customer…) each answer on their own, then <strong>anonymously peer-review and rank</strong> each other. A <strong>chairman</strong> merges the strongest points into one decision with a scorecard and the best dissenting view.</p>
+
+  <h2>How it works</h2>
+  <ol>
+    <li><strong>Frame:</strong> restate the question, set weighted criteria, pick 3–5 personas, always including a Skeptic.</li>
+    <li><strong>First opinions:</strong> the personas answer in parallel as Claude subagents.</li>
+    <li><strong>Anonymous peer review:</strong> answers are relabeled A, B, C…, critiqued and ranked.</li>
+    <li><strong>Optional rebuttal round</strong> for contested, high-stakes questions.</li>
+    <li><strong>Chairman synthesis:</strong> final answer, scorecard, resolved disagreements, dissent, next steps.</li>
+  </ol>
+
+  <h2>Install</h2>
+<pre>/plugin marketplace add DennyKot/everyday-llm-council
+/plugin install everyday-llm-council@everyday-llm-council</pre>
+  <p>Or copy <code>skills/council</code> into <code>~/.claude/skills/</code> to get the short <code>/council</code> command.</p>
+
+  <h2>Use it for</h2>
+  <p>Naming, architecture choices, tech stack trade-offs, product strategy, pricing, positioning: any decision that benefits from several viewpoints and one clear verdict.</p>
+
+  <footer>MIT licensed · <a href="https://github.com/DennyKot/everyday-llm-council">github.com/DennyKot/everyday-llm-council</a></footer>
+</main>
+</body>
+</html>

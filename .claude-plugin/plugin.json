@@ -1,0 +1,10 @@
+{
+  "name": "everyday-llm-council",
+  "version": "1.0.0",
+  "description": "Everyday LLM Council for Claude Code: expert personas debate, anonymously peer-rank each other, and a chairman decides. Inspired by Karpathy's llm-council. No API keys.",
+  "author": { "name": "DennyKot", "url": "https://github.com/DennyKot" },
+  "homepage": "https://github.com/DennyKot/everyday-llm-council",
+  "repository": "https://github.com/DennyKot/everyday-llm-council",
+  "license": "MIT",
+  "keywords": ["llm-council", "council", "multi-agent", "debate", "subagents", "decision-making", "claude-code", "skill"]
+}
